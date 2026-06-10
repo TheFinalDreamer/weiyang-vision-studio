@@ -1,0 +1,12 @@
+# requirements.txt
+# AI_Douyin_Video_Account 项目依赖
+#
+# 本项目优先使用Python标准库，仅在必要时引入第三方库
+# 安装：pip install -r requirements.txt
+
+# 当前所有脚本均使用Python标准库（csv, os, sys, datetime, collections）
+# 无需额外安装依赖
+
+# 如后续需要数据分析功能，可取消以下注释：
+# pandas>=2.0.0
+# openpyxl>=3.1.0
